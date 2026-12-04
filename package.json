@@ -1,0 +1,21 @@
+{
+  "name": "gameofclues",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@12.0.2",
+  "scripts": {
+    "install:all": "npm --prefix client install && npm --prefix server install",
+    "dev:web": "npm --prefix client run dev:web",
+    "dev:admin": "npm --prefix client run dev:admin",
+    "dev:server": "npm --prefix server run start:dev",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "build": "npm run build:client && npm run build:server",
+    "test:client": "npm --prefix client run test",
+    "test:server": "npm --prefix server run test",
+    "test": "npm run test:client && npm run test:server",
+    "lint:server": "npm --prefix server run lint",
+    "format": "npm --prefix client run format && npm --prefix server run format",
+    "format:check": "npm --prefix client run format:check && npm --prefix server run format:check"
+  }
+}

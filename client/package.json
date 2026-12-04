@@ -1,0 +1,44 @@
+{
+  "name": "gameofclues-client",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@12.0.2",
+  "scripts": {
+    "ng": "ng",
+    "dev:web": "ng serve web --port 4200",
+    "dev:admin": "ng serve admin --port 4201",
+    "build:web": "ng build web",
+    "build:admin": "ng build admin",
+    "build": "npm run build:web && npm run build:admin",
+    "test:web": "ng test web --watch=false",
+    "test:admin": "ng test admin --watch=false",
+    "test": "npm run test:web && npm run test:admin",
+    "format": "prettier --write \"apps/**/*.{ts,html,scss,json}\" \"libs/**/*.{ts,html,scss,json}\"",
+    "format:check": "prettier --check \"apps/**/*.{ts,html,scss,json}\" \"libs/**/*.{ts,html,scss,json}\""
+  },
+  "dependencies": {
+    "@angular/animations": "^22.1.0",
+    "@angular/cdk": "^22.1.0",
+    "@angular/common": "^22.1.0",
+    "@angular/compiler": "^22.1.0",
+    "@angular/core": "^22.1.0",
+    "@angular/forms": "^22.1.0",
+    "@angular/material": "^22.1.0",
+    "@angular/platform-browser": "^22.1.0",
+    "@angular/router": "^22.1.0",
+    "leaflet": "^1.9.4",
+    "rxjs": "~7.8.0",
+    "socket.io-client": "^4.8.1",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.1.8",
+    "@angular/cli": "^22.1.8",
+    "@angular/compiler-cli": "^22.1.0",
+    "@types/leaflet": "^1.9.17",
+    "jsdom": "^28.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^4.0.8"
+  }
+}

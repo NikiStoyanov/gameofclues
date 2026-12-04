@@ -1,0 +1,18 @@
+<goc-brand-header [title]="title()" />
+
+<mat-sidenav-container class="admin-layout">
+  <mat-sidenav mode="side" opened class="admin-sidenav">
+    <mat-nav-list>
+      @for (section of sections; track section.label) {
+        <a mat-list-item>
+          <mat-icon matListItemIcon>{{ section.icon }}</mat-icon>
+          <span matListItemTitle>{{ section.label }}</span>
+        </a>
+      }
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="admin-content">
+    <router-outlet />
+  </mat-sidenav-content>
+</mat-sidenav-container>

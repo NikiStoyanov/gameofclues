@@ -1,0 +1,12 @@
+<goc-brand-header [title]="title()">
+  <nav class="nav-links" aria-label="Основна навигация">
+    <a mat-button routerLink="/">Начало</a>
+    <a mat-button routerLink="/play">Играй с код</a>
+    <a mat-button routerLink="/app">Моят профил</a>
+    <a mat-flat-button routerLink="/login">Вход</a>
+  </nav>
+</goc-brand-header>
+
+<main class="main-container">
+  <router-outlet />
+</main>
